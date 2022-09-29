@@ -3,28 +3,33 @@
 ***
 
 * **Afrikaans**<br />
-Code: af<br />
+Code: af
 * **Albanian**:<br />
-Code: sq<br />
+Code: sq
 * **Arabic**:<br />
-Code: ar<br />
-* **Armenian**:<br />
-Code: hy<br />
+Code: ar
 * **Catalan**:<br />
-Code: ca<br />
+Code: ca
 * **Chinese**:<br />
-Code: zh<br />
+Code: zh
 * **Croatian**:<br />
-Code: hr<br />
+Code: hr
 * **Czech**:<br />
-Code: cs<br />
-* **Danish**: da <br />
-* **Dutch**: nl <br />
-* **English**: en <br />
-* **Esperanto**: eo <br />
-* **Finnish**: fi <br />
-* **French**: fr <br />
-* **German**: de <br />
+Code: cs
+* **Danish**:<br />
+Code: da
+* **Dutch**:<br />
+Code: nl
+* **English**:<br />
+Code: dn
+* **Esperanto**:<br />
+Code: eo
+* **Finnish**:<br />
+Code: fi
+* **French**:<br />
+Code: fr
+* **German**:<br />
+Code: de
 * **el (Greek)
 * **hi (Hindi)
 * **hu (Hungarian)
