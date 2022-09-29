@@ -1,4 +1,4 @@
-**List of supported google text to speech plugin languages**
+**List of supported TTS plugin languages**
 
 ***
 
