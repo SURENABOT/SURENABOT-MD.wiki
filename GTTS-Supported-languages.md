@@ -2,97 +2,97 @@
 
 ***
 
-* **Afrikaans**<br />
+* **Afrikaans**
 Code: af
-* **Albanian**:<br />
+* **Albanian**
 Code: sq
-* **Arabic**:<br />
+* **Arabic**
 Code: ar
-* **Catalan**:<br />
+* **Catalan**
 Code: ca
-* **Chinese**:<br />
+* **Chinese**
 Code: zh
-* **Croatian**:<br />
+* **Croatian**
 Code: hr
-* **Czech**:<br />
+* **Czech**
 Code: cs
-* **Danish**:<br />
+* **Danish**
 Code: da
-* **Dutch**:<br />
+* **Dutch**
 Code: nl
-* **English**:<br />
+* **English**
 Code: dn
-* **Esperanto**:<br />
+* **Esperanto**
 Code: eo
-* **Finnish**:<br />
+* **Finnish**
 Code: fi
-* **French**:<br />
+* **French**
 Code: fr
-* **German**:<br />
+* **German**
 Code: de
-* **Greek**:<br />
+* **Greek**
 Code: el
-* **Hindi**:<br />
+* **Hindi**
 Code: hi
-* **Hungarian**:<br />
+* **Hungarian**
 Code: hu
-* **Icelandic**:<br />
+* **Icelandic**
 Code: is
-* **Indonesian**:<br />
+* **Indonesian**
 Code: id
-* **Italian**:<br />
+* **Italian**
 Code: it
-* **Japanese**:<br />
+* **Japanese**
 Code: ja
-* **Korean**:<br />
+* **Korean**
 Code: ko
-* **Latin**:<br />
+* **Latin**
 Code: la
-* **Latvian**:<br />
+* **Latvian**
 Code: lv
-* **Macedonian**:<br />
+* **Macedonian**
 Code: mk
-* **Norwegian**:<br />
+* **Norwegian**
 Code: no
-* **Polish**:<br />
+* **Polish**
 Code: pl
-* **Portuguese**:<br />
+* **Portuguese**
 Code: pt
-* **Romanian**:<br />
+* **Romanian**
 Code: ro
-* **Russian**:<br />
+* **Russian**
 Code: ru
-* **Serbian**:<br />
+* **Serbian**
 Code: sr
-* **Slovak**:<br />
+* **Slovak**
 Code: sk
-* **Spanish**:<br />
+* **Spanish**
 Code: es
-* **Swahili**:<br />
+* **Swahili**
 Code: sw
-* **Swedish**:<br />
+* **Swedish**
 Code: sv
-* **Tamil**:<br />
+* **Tamil**
 Code: ta
-* **Thai**:<br />
+* **Thai**
 Code: th
-* **Turkish**:<br />
+* **Turkish**
 Code: tr
-* **Vietnamese**:<br />
+* **Vietnamese**
 Code: vi
-* **Welsh**:<br />
+* **Welsh**
 Code: cy
-* **English Australia**:<br />
+* **English Australia**
 Code: au
-* **English United Kingdom**:<br />
+* **English United Kingdom**
 Code: uk
-* **English United States**:<br />
+* **English United States**
 Code: us
-* **Spanish Spain**:<br />
+* **Spanish Spain**
 Code: es
-* **Chinese Taiwan**:<br />
+* **Chinese Taiwan**
 Code: tw
-* **Haitian Creole**:<br />
+* **Haitian Creole**
 Code: ht
-* **Portuguese Brazil**:<br />
+* **Portuguese Brazil**
 Code: br
