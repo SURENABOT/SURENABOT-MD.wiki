@@ -2,7 +2,7 @@
 
 af <br />
 <details>
-  <summary>☎️ Afrikans: </summary>
+  <summary>☎️ Afrikans:
 sq (Albanian) <br />
 ar (Arabic) <br />
 hy (Armenian) <br />
