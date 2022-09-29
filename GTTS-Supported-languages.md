@@ -30,32 +30,58 @@ Code: fi
 Code: fr
 * **German**:<br />
 Code: de
-* **el (Greek)
-* **hi (Hindi)
-* **hu (Hungarian)
-* **is (Icelandic)
-* **id (Indonesian)
-* **it (Italian)
-* **ja (Japanese)
-* **ko (Korean)
-* **la (Latin)
-* **lv (Latvian)
-* **mk (Macedonian)
-* **no (Norwegian)
-* **pl (Polish)
-* **pt (Portuguese)
-* **ro (Romanian)
-* **ru (Russian)
-* **sr (Serbian)
-* **sk (Slovak)
-* **es (Spanish)
-* **sw (Swahili)
-* **sv (Swedish)
-* **ta (Tamil)
-* **th (Thai)
-* **tr (Turkish)
-* **vi (Vietnamese)
-* **cy (Welsh)
+* **Greek**:<br />
+Code: el
+* **Hindi**:<br />
+Code: hi
+* **Hungarian**:<br />
+Code: hu
+* **Icelandic**:<br />
+Code: is
+* **Indonesian**:<br />
+Code: id
+* **Italian**:<br />
+Code: it
+* **Japanese**:<br />
+Code: ja
+* **Korean**:<br />
+Code: ko
+* **Latin**:<br />
+Code: la
+* **Latvian**:<br />
+Code: lv
+* **Macedonian**:<br />
+Code: mk
+* **Norwegian**:<br />
+Code: no
+* **Polish**:<br />
+Code: pl
+* **Portuguese**:<br />
+Code: pt
+* **Romanian**:<br />
+Code: ro
+* **Russian**:<br />
+Code: ru
+* **Serbian**:<br />
+Code: sr
+* **Slovak**:<br />
+Code: sk
+* **Spanish**:<br />
+Code: es
+* **Swahili**:<br />
+Code: sw
+* **Swedish**:<br />
+Code: sv
+* **Tamil**:<br />
+Code: ta
+* **Thai**:<br />
+Code: th
+* **Turkish**:<br />
+Code: tr
+* **Vietnamese**:<br />
+Code: vi
+* **Welsh**:<br />
+Code: cy
 * **au (English Australia)
 * **uk (English United Kingdom)
 * **us (English United States)
