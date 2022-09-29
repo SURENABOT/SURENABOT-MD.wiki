@@ -1,10 +1,10 @@
-af (Afrikans)
-sq (Albanian)
-ar (Arabic)
-hy (Armenian)
-ca (Catalan)
-zh (Chinese)
-hr (Croatian)
+af (Afrikans) <br />
+sq (Albanian) <br />
+ar (Arabic) <br />
+hy (Armenian) <br />
+ca (Catalan) <br />
+zh (Chinese) <br />
+hr (Croatian) <br />
 cs (Czech)
 cn (Chinese)
 da (Danish)
