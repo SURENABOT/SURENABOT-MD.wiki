@@ -18,8 +18,6 @@ Code: zh<br />
 Code: hr<br />
 * **Czech**:<br />
 Code: cs<br />
-* **Chinese**:<br />
-Code: cn<br />
 * **Danish**: da <br />
 * **Dutch**: nl <br />
 * **English**: en <br />
