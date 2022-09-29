@@ -1,21 +1,21 @@
 **List of supported google text to speech plugin languages**
 
 Afrikaans ☛ af <br />
-sq (Albanian) <br />
-ar (Arabic) <br />
-hy (Armenian) <br />
-ca (Catalan) <br />
-zh (Chinese) <br />
-hr (Croatian) <br />
-cs (Czech) <br />
-cn (Chinese) <br />
-da (Danish) <br />
-nl (Dutch) <br />
-en (English) <br />
-eo (Esperanto) <br />
-fi (Finnish) <br />
-fr (French) <br />
-de (German) <br />
+Albanian ☛ sq <br />
+Arabic ☛ ar <br />
+Armenian ☛ hy <br />
+ca (Catalan)☛  <br />
+zh (Chinese)☛  <br />
+hr (Croatian)☛  <br />
+cs (Czech)☛  <br />
+cn (Chinese)☛  <br />
+da (Danish)☛  <br />
+nl (Dutch)☛  <br />
+en (English)☛  <br />
+eo (Esperanto)☛  <br />
+fi (Finnish)☛  <br />
+fr (French)☛  <br />
+de (German)☛  <br />
 el (Greek)
 hi (Hindi)
 hu (Hungarian)
