@@ -2,7 +2,7 @@
 
 ***
 
-**Afrikaans**  af <br />
+**Afrikaans**  `SSS`af <br />
 Albanian ☛ sq <br />
 Arabic ☛ ar <br />
 Armenian ☛ hy <br />
