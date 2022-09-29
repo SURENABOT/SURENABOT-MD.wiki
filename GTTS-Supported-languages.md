@@ -1,3 +1,5 @@
+**List of supported google text to speech plugin languages**
+
 af (Afrikans) <br />
 sq (Albanian) <br />
 ar (Arabic) <br />
