@@ -4,18 +4,18 @@ Afrikaans ☛ af <br />
 Albanian ☛ sq <br />
 Arabic ☛ ar <br />
 Armenian ☛ hy <br />
-ca (Catalan)☛  <br />
-zh (Chinese)☛  <br />
-hr (Croatian)☛  <br />
-cs (Czech)☛  <br />
-cn (Chinese)☛  <br />
-da (Danish)☛  <br />
-nl (Dutch)☛  <br />
-en (English)☛  <br />
-eo (Esperanto)☛  <br />
-fi (Finnish)☛  <br />
-fr (French)☛  <br />
-de (German)☛  <br />
+Catalan☛ ca <br />
+Chinese ☛ zh <br />
+Croatian ☛ hr <br />
+Czech ☛ cs <br />
+Chinese ☛  cn <br />
+Danish ☛ da <br />
+Dutch ☛ nl <br />
+English ☛ en <br />
+Esperanto ☛ eo <br />
+Finnish ☛  fi <br />
+French ☛ fr <br />
+German ☛ de <br />
 el (Greek)
 hi (Hindi)
 hu (Hungarian)
