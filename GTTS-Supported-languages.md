@@ -5,15 +5,15 @@ hy (Armenian) <br />
 ca (Catalan) <br />
 zh (Chinese) <br />
 hr (Croatian) <br />
-cs (Czech)
-cn (Chinese)
-da (Danish)
-nl (Dutch)
-en (English)
-eo (Esperanto)
-fi (Finnish)
-fr (French)
-de (German)
+cs (Czech) <br />
+cn (Chinese) <br />
+da (Danish) <br />
+nl (Dutch) <br />
+en (English) <br />
+eo (Esperanto) <br />
+fi (Finnish) <br />
+fr (French) <br />
+de (German) <br />
 el (Greek)
 hi (Hindi)
 hu (Hungarian)
