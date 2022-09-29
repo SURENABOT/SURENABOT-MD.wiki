@@ -1,6 +1,6 @@
 **List of supported google text to speech plugin languages**
 
-Afrikaans ☛ af <br />
+Afrikaans ☞ af <br />
 Albanian ☛ sq <br />
 Arabic ☛ ar <br />
 Armenian ☛ hy <br />
