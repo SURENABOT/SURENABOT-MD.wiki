@@ -82,11 +82,17 @@ Code: tr
 Code: vi
 * **Welsh**:<br />
 Code: cy
-* **au (English Australia)
-* **uk (English United Kingdom)
-* **us (English United States)
-* **es (Spanish Spain)
-* **us (Spanish United States)
-* **tw (Chinese Taiwan)
-* **ht (Haitian Creole)
-* **br (Portuguese Brazil)
+* **English Australia**:<br />
+Code: au
+* **English United Kingdom**:<br />
+Code: uk
+* **English United States**:<br />
+Code: us
+* **Spanish Spain**:<br />
+Code: es
+* **Chinese Taiwan**:<br />
+Code: tw
+* **Haitian Creole**:<br />
+Code: ht
+* **Portuguese Brazil**:<br />
+Code: br
