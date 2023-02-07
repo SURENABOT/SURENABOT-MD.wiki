@@ -9,9 +9,9 @@ Surena plugins work in two ways. The first method is using commands and the seco
 ``` js
 let handler = async (m, { text }) => {}
 
-handler.help = ['say [text]']
-handler.tags = ['tools']
-handler.command = ['test']
-handler.description = ['Surena says your text']
+handler.help = ['The text shows in menu']
+handler.tags = ['tag of plugin']
+handler.command = ['command of plugin']
+handler.description = ['description of plugin']
 module.exports = handler
 ```
